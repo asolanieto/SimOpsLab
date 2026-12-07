@@ -9,10 +9,11 @@ import sqlite3
 import tempfile
 import time
 from contextlib import contextmanager
-from datetime import UTC, datetime
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
+from ._compat import UTC
 from .contracts import (
     ArtifactRef,
     CampaignSpec,

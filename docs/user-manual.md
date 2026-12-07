@@ -4,7 +4,7 @@ This guide covers the local SimOps Lab interface. The runner stores campaigns in
 
 ## Requirements and installation
 
-- Python 3.11 or later.
+- Python 3.10 or later.
 - The core and CLI do not require ROS, Gazebo, or optional dependencies.
 - The Nav2 example requires Docker Engine with an accessible daemon, Linux `amd64`/x86_64, access to GHCR and Ubuntu Archive during image build, and several GB of free disk space.
 

@@ -6,9 +6,9 @@ import math
 import random
 from collections.abc import Callable, Iterable, Mapping, Sequence
 from dataclasses import dataclass, field
-from enum import StrEnum
 from typing import TypeAlias
 
+from ._compat import StrEnum
 from .contracts import JSONScalar, JSONValue
 
 

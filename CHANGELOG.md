@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+- Python 3.10 support: `StrEnum` and `UTC` come from `simops._compat`, which backports them when the standard library lacks
+  them. `requires-python` is now `>=3.10` and CI tests 3.10.
+
 ## 0.1.1
 
 - README: setup for Claude Code, Claude Desktop/Cursor and Codex with `uvx`, and an example result figure.

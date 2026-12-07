@@ -8,9 +8,10 @@ import shutil
 import subprocess
 import time
 from collections.abc import Sequence
-from datetime import UTC, datetime
+from datetime import datetime
 from pathlib import Path
 
+from ._compat import UTC
 from .backends import ExecutionContext
 from .contracts import (
     MetricState,

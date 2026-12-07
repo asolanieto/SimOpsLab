@@ -4,10 +4,10 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "simops-lab"
-version = "0.1.1"
+version = "0.1.2"
 description = "Portable, reproducible experiment campaigns for simulation and system evaluation"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 license = "Apache-2.0"
 authors = [{ name = "asolanieto" }]
 dependencies = []

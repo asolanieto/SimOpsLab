@@ -10,8 +10,9 @@ import hashlib
 import math
 import random
 from collections.abc import Sequence
-from datetime import UTC, datetime
+from datetime import datetime
 
+from ._compat import UTC
 from .backends import ExecutionContext
 from .contracts import (
     MetricState,
